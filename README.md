@@ -2,7 +2,7 @@
 
 A Deep Q-Network (DQN) agent, written in PyTorch, that learns to land the spacecraft in Gymnasium's `LunarLander-v3` environment from scratch. After 5,000 training episodes it averages **~274 reward over 100 episodes**, well above the standard "solved" score of 200.
 
-[![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/YOUR-USERNAME/lunar-lander-dqn/blob/main/dqn_lunar_lander.ipynb)
+[![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/Xosoul1313/lunar-lander-dqn/blob/main/dqn_lunar_lander.ipynb)
 
 ![Learning curve](learning_curve.png)
 
