@@ -59,5 +59,5 @@ jupyter notebook dqn_lunar_lander.ipynb
 
 ## Notes
 
-- [Add here if applicable: "Structure based on [course / tutorial name]; the hyperparameters and results are from my own training run."]
+- This is not 100% my own code I learned this from "AI A-Z [2026]: Agentic AI, Gen AI, Prompt Engineering and RL" By Hadelin De Ponteves and Krill Eremenko located on Udemy.
 - The notebook's built-in "solved" check was set to a score of 500, which this environment never reaches (the practical maximum is a little under 300), so the run continued for the full 5,000 episodes.
